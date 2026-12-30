@@ -1,0 +1,52 @@
+.presente-card { animation: entrada-presente .48s cubic-bezier(.16,1,.3,1) both, flutuar 6.7s 2s ease-in-out infinite; }
+.presente-card:focus-within { animation-play-state: running, paused; }
+@keyframes entrada-presente { from { opacity: .68; translate: 0 7px; } to { opacity: 1; translate: 0 0; } }
+@keyframes flutuar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+
+.convite-tela { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(27px, 9vw, 131px); align-items: center; padding-block: clamp(37px, 7vw, 100px); }
+.convite-intro h1 { margin-block: 11px 7px; }
+.convite-intro em, .envelope-carta em { color: #79613e; font-weight: 500; }
+.convite-intro p { font-weight: 760; color: var(--muted); }
+.convite-intro img { width: min(100%, 325px); aspect-ratio: 1.43; object-fit: cover; border-radius: 5px; margin-top: 16px; }
+.convite-interacao { display: grid; justify-items: center; gap: 17px; position: relative; padding-top: clamp(41px, 8vw, 125px); }
+.convite-interacao .texto-menor { color: var(--muted); text-align: center; }
+.convite-acoes { justify-content: center; }
+.envelope { position: relative; width: min(100%, 505px); aspect-ratio: 1.53; isolation: isolate; perspective: 1050px; }
+.envelope-fundo, .envelope-bolso, .envelope-aba { position: absolute; inset: 0; border-radius: 8px; background: #d8c8a8; }
+.envelope-fundo { box-shadow: 0 17px 37px #5c4d302a; }
+.envelope-bolso { z-index: 3; clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%); background: conic-gradient(from 220deg at 50% 59%, #d6c6a8 0deg 83deg, #e6d9bc 84deg 255deg, #cbbb99 256deg 280deg, #e0d2b3 281deg 360deg); }
+.envelope-aba { z-index: 4; background: #e6d7b9; clip-path: polygon(0 0, 100% 0, 50% 63%); transform-origin: top; backface-visibility: visible; }
+.envelope-selo { position: absolute; z-index: 5; top: 48%; left: 50%; translate: -50% 0; display: grid; place-items: center; width: clamp(38px, 6vw, 64px); aspect-ratio: 1; border-radius: 50%; background: #954955; color: #f0d9d6; box-shadow: inset 0 0 0 4px #b1636e, 0 4px 12px #70455765; }
+.envelope-carta { display: grid; align-content: center; justify-items: center; gap: 5px; text-align: center; position: absolute; z-index: 2; inset: 8% 7% 3%; padding: 10px; border: 6px double #c9bb9e; border-radius: 3px; background: #fffaf0; }
+.envelope-carta strong { font: 650 clamp(1.4rem, 3.6vw, 3.1rem)/1 var(--display); }
+.envelope-carta p { font-size: clamp(.64rem, 1.2vw, .92rem); }
+.envelope-carta small { font-size: clamp(.62rem, 1.1vw, .82rem); }
+.abrindo .envelope-aba { animation: aba 2.15s .35s cubic-bezier(.22,.7,.3,1) both; }
+.abrindo .envelope-selo { animation: selo .95s both; }
+.abrindo .envelope-carta { animation: carta 3.1s 1.55s cubic-bezier(.2,.7,.25,1) both; }
+.aberto .envelope-aba { transform: rotateX(178deg); z-index: 1; }
+.aberto .envelope-selo { opacity: 0; }
+.aberto .envelope-carta { transform: translateY(-42%); z-index: 5; box-shadow: 0 8px 20px #47391f26; }
+@keyframes aba { 0% { transform: rotateX(0); z-index: 4; } 69% { z-index: 4; } 70%, 100% { z-index: 1; } 100% { transform: rotateX(178deg); } }
+@keyframes selo { 0% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(1.11) rotate(-8deg); } }
+@keyframes carta { 0% { transform: translateY(0); z-index: 2; } 50% { transform: translateY(-59%); z-index: 2; } 51% { z-index: 5; } 100% { transform: translateY(-42%); z-index: 5; box-shadow: 0 8px 20px #47391f26; } }
+
+.celebracao { pointer-events: none; overflow: hidden; position: fixed; z-index: 8; inset: 0; }
+.estouro { position: absolute; left: var(--x); top: var(--y); }
+.centelha { position: absolute; width: 6px; height: 6px; border-radius: 50%; opacity: 0; background: var(--cor); box-shadow: 0 0 7px var(--cor); animation: estourar 1.7s var(--atraso) cubic-bezier(.1,.65,.23,1) both; }
+.foguete { position: absolute; opacity: 0; width: 3px; height: 39px; background: linear-gradient(0deg, transparent, #ebe3bb); animation: subir .62s calc(var(--atraso) - .62s) ease-out both; }
+.confete { position: absolute; left: var(--x); top: 0; opacity: 0; width: 7px; height: 10px; background: var(--cor); animation: cair 2.35s var(--atraso) ease-in both; }
+@keyframes subir { 0% { opacity: 0; transform: translateY(60vh); } 15% { opacity: 1; } 87% { opacity: .95; } 100% { opacity: 0; transform: translateY(0) scale(.6); } }
+@keyframes estourar { 0% { opacity: 1; transform: scale(.6); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx), calc(var(--dy) + 44px)) scale(.21); } }
+@keyframes cair { 0% { opacity: 0; transform: translateY(-30px) rotate(0); } 15% { opacity: .95; } 88% { opacity: .9; } 100% { opacity: 0; transform: translate(var(--dx), 98vh) rotate(540deg); } }
+@media (max-width: 700px) {
+  .convite-tela { grid-template-columns: 1fr; text-align: center; }
+  .convite-intro img { margin-inline: auto; width: min(100%, 210px); }
+  .convite-interacao { padding-top: 42px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .celebracao { display: none; }
+  .presente-card { animation: none; }
+  .botao:active:not(:disabled), .icone:active:not(:disabled) { transform: none; }
+}

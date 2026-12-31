@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/para-sempre/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/para-sempre/_next/static/chunks/09vcbc0k-2uuj.js"
+4:I[17560,["$2","$3"],"EstadoProvider"]
+5:I[70179,["$2","$3"],"AudioProvider"]
+6:"/para-sempre/_next/static/chunks/38tl115brvojt.js"
+7:"/para-sempre/_next/static/chunks/1ievs_172lmbi.js"
+8:I[81913,["$2","$3","$6","$7"],"Moldura"]
+9:I[39756,["$2","$3"],"default"]
+a:I[37457,["$2","$3"],"default"]
+b:I[81913,["$2","$3","$6","$7"],"CabecalhoPagina"]
+c:I[22016,["$2","$3"],""]
+13:"$Sreact.suspense"
+14:I[50135,["$2","$3","$6","$7"],"PedidoRota"]
+15:I[97367,["$2","$3"],"OutletBoundary"]
+18:"ViewportBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+1c:I[27201,["$2","$3"],"IconMark"]
+:HL["/para-sempre/_next/static/chunks/0ligvk7aj4tbx.css","style"]
+e:X
+11:X
+11:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$13",null,{"fallback":["$","$Lb",null,{"titulo":"Agradecimento","foto":"img_3107","texto":"Carregando pedido…"}],"children":["$","$L14",null,{"tela":"agradecimento"}]}],[["$","script","script-0",{"src":"/para-sempre/_next/static/chunks/38tl115brvojt.js","async":true}],["$","script","script-1",{"src":"/para-sempre/_next/static/chunks/1ievs_172lmbi.js","async":true}]],["$","$L15",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$e"}}]]
+f:[["children",{"s":"agradecimento","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/para-sempre/_next/static/chunks/0ligvk7aj4tbx.css","precedence":"next"}],["$","script","script-0",{"src":"/para-sempre/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/para-sempre/_next/static/chunks/09vcbc0k-2uuj.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","$Lb",null,{"titulo":"Página indisponível","foto":"img_0146","texto":"Confira o endereço ou volte ao início."}],["$","div",null,{"className":"secao corpo","children":["$","$Lc",null,{"className":"botao","href":"/","children":"Voltar ao início"}]}]],[]]}]}]}]}]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Agradecimento · Para sempre G&P"}],["$","meta","1",{"name":"description","content":"A história e os presentes de casamento de Giovanni e Paloma."}],["$","link","2",{"rel":"manifest","href":"/para-sempre/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"icon","href":"/para-sempre/monograma.svg"}],["$","$L1c","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$e"}},"u":"$@1e","b":"cZ6vFEqBmB2cQZTX5Vgut"}
+16:null
+e:300
+1e:true
+e:C
+10:"$undefined"
+d:"$undefined"
+1d:"$undefined"
+17:"$undefined"

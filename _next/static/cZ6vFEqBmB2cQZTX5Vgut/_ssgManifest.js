@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fconvite\u002F[[...token]]","\u002Fpainel\u002F[[...demo]]","\u002Fpresentes\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
